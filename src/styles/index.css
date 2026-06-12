@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+    --cream: #f2ede6;
+    --cream-dark: #e8e1d8;
+    --black: #0a0a0a;
+    --black-soft: #1a1a1a;
+    --grey: #666;
+    --grey-light: #999;
+    --border: #d0c8be;
+    --red: #c0392b;
+    --bebas: "Bebas Neue", sans-serif;
+    --playfair: "Playfair Display", serif;
+    --mono: "DM Mono", monospace;
+    --container: 1400px;
+    --nav-h: 56px;
+}
+
+body {
+    font-family: var(--bebas);
+    letter-spacing: 1.2px;
+    color: var(--black);
+}
