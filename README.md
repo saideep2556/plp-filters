@@ -1,18 +1,109 @@
-# React + Vite
+# 🛍️ Shop.fake — Product Listing App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, minimal multi-page e-commerce product listing app built with React, Vite, and Tailwind CSS. Browse products, filter by category, and view detailed product pages.
 
-Currently, two official plugins are available:
+## 🔗 Live Demo
+[\[Deploy link here\]](https://shopdotfake.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- Browse 20 products from FakeStore API
+- Filter by category — Electronics, Jewelery, Men's & Women's Clothing
+- Live product count per filter
+- Clean product detail page with full info
+- Price converted from USD to INR
+- WhatsApp enquiry button on product detail
+- Star rating and review count
+- Breadcrumb navigation
+- Fully responsive — mobile + desktop
+- Loading states across all pages
 
-Note: This will impact Vite dev & build performances.
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 18
+- Vite
+- React Router v6
+- Tailwind CSS
+- FakeStore API (free, no key needed)
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repo
+```bash
+git clone https://github.com/saideep2556/plp-filters.git
+cd plp-filters
+```
+
+### 2. Install dependencies
+```bash
+npm install
+```
+
+### 3. Set up environment variables
+
+Create a `.env` file in the project root:
+```
+VITE_WA_NUMBER=91xxxxxxxxxx
+```
+
+### 4. Run the app
+```bash
+npm run dev
+```
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+├── components/
+│   ├── FilterBar.jsx
+│   ├── ProductGrid.jsx
+│   └── ProductCard.jsx
+├── layout/
+│   ├── Header.jsx
+│   ├── Footer.jsx
+│   └── MainLayout.jsx
+├── pages/
+│   ├── Homepage.jsx
+│   ├── Products.jsx
+│   ├── ProductDetail.jsx
+│   └── NotFound.jsx
+├── styles/
+│   ├── App.css
+│   └── Header.css
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## 📄 Pages
+
+| Route | Page | Description |
+|---|---|---|
+| `/` | Homepage | Hero section with Shop Now CTA |
+| `/products` | Products | Full listing with category filter |
+| `/products/:id` | ProductDetail | Single product with full details |
+| `*` | 404 | Not found page |
+
+---
+
+## 🧠 Concepts Practiced
+
+- React Router v6 — `createBrowserRouter`, `Route`, `Outlet`
+- `useParams` — dynamic route segments
+- `useEffect` — fetch on mount and on param change
+- Derived state — filtering without extra useState
+- Tailwind CSS — utility-first responsive styling
+- Layout pattern — `MainLayout` with `Outlet`
+- Environment variables in Vite
+
+---
